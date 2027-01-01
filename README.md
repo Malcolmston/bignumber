@@ -3,7 +3,7 @@
 Finite arbitrary precision decimal arithmetic. Independent Go implementation of a scoped subset of [bignumber.js](https://github.com/MikeMcl/bignumber.js), compared against the published upstream release 11.2.0.
 
 ```sh
-go get github.com/malcolmston/bignumber@v0.1.0
+go get goported.com/bignumber@v0.2.0
 go run ./examples
 ```
 
